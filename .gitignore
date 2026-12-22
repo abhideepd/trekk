@@ -1,0 +1,13 @@
+# Dependencies & build output
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+backend/.gradle/
+backend/build/
+backend/data/
+backend/src/main/resources/static/
+
+# Local / OS / IDE
+.DS_Store
+*.log
+.idea/workspace.xml
